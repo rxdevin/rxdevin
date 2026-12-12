@@ -1,4 +1,4 @@
-<img align="right" src="https://visitor-badge.laobi.icu/badge?page_id=rookie2373.rookie2373" style="height:30px">
+<img align="right" src="https://visitor-badge.laobi.icu/badge?page_id=rxdevin.rxdevin" style="height:30px">
 
 <h1 align="center">
   <a href="https://git.io/typing-svg">
@@ -19,7 +19,7 @@
 </div>
 
 <h3>💬 I am a Software Engineer!</h3>
-<h3>🔭 I’m currently working on <a href="https://github.com/rookie2373/chatsky">Chatsky</a></h3>
+<h3>🔭 I’m currently working on <a href="https://github.com/rxdevin/chatsky">Chatsky</a></h3>
 <h3>🌱 I'm Currently learning <a href="https://angular.dev">Angular</a> and <a href="https://spring.io">Spring</a></h3>
 <h3>📫 Reach me at <a href="mailto:rrkundkar777@gmail.com?subject=Github connect&body=Hii Rookie">Rushikesh's email</a></h3>
 
@@ -44,22 +44,22 @@
 
 <h2>Stats</h2>
 <p align = "center">
-  <img src = "https://github-readme-stats-nine-rho-49.vercel.app/api?username=rookie2373&show_icons=true&theme=radical&line_height=40&count_private=true&cache_seconds=1800&title_color=red&include_all_commits=true">
+  <img src = "https://github-readme-stats-nine-rho-49.vercel.app/api?username=rxdevin&show_icons=true&theme=radical&line_height=40&count_private=true&cache_seconds=1800&title_color=red&include_all_commits=true">
 </p>
 
 <h2>Top languages</h2>
 <p align = "center">
-  <img src = "https://github-readme-stats-nine-rho-49.vercel.app/api/top-langs/?username=rookie2373&theme=midnight-purple" style="width:400px">
+  <img src = "https://github-readme-stats-nine-rho-49.vercel.app/api/top-langs/?username=rxdevin&theme=midnight-purple" style="width:400px">
 </p>
 
 <h2>Trophies</h2>
 <p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=rookie2373&theme=onedark">
+  <img src="https://github-profile-trophy.vercel.app/?username=rxdevin&theme=onedark">
 </p>
 
 <h2>Contributions</h2>
 <p align="center">
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=rookie2373&bg_color=2c3e50&color=41b883&line=41b883&point=f6f8fa&area=true&hide_border=true" width="100%"/>
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=rxdevin&bg_color=2c3e50&color=41b883&line=41b883&point=f6f8fa&area=true&hide_border=true" width="100%"/>
 </p>
 
 
@@ -168,7 +168,7 @@
   <a href="mailto:rrkundkar777@gmail.com">
     <img src="https://img.shields.io/badge/-Gmail-c14438?style=flat&logo=Gmail&logoColor=white" style="height:30px">
   </a>
-  <a href="https://github.com/rookie2373/">
+  <a href="https://github.com/rxdevin/">
     <img src="https://img.shields.io/badge/-Github-000?style=flat&logo=Github&logoColor=white" style="height:30px">
   </a>
 </p>
