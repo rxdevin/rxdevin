@@ -52,17 +52,6 @@
   <img src = "https://github-readme-stats-nine-rho-49.vercel.app/api/top-langs/?username=rxdevin&theme=midnight-purple" style="width:400px">
 </p>
 
-<h2>Trophies</h2>
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=rxdevin&theme=onedark">
-</p>
-
-<h2>Contributions</h2>
-<p align="center">
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=rxdevin&bg_color=2c3e50&color=41b883&line=41b883&point=f6f8fa&area=true&hide_border=true" width="100%"/>
-</p>
-
-
 <h1>My Stack</h1>
 
 <h2>Programming languages</h2>
